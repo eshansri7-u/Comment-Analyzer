@@ -1,0 +1,27 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+backend/.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Env files (do not commit secrets)
+.env
+backend/.env
+frontend/.env
+
+# Node/React
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# IDE/editor
+.vscode/
+.idea/
+
